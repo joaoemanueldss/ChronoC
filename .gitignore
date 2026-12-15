@@ -1,0 +1,8 @@
+# executáveis e objetos
+chrono
+*.exe
+*.o
+*.out
+
+# gerado pelo programa
+eventos.txt
