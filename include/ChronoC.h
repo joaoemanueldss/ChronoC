@@ -3,7 +3,7 @@
 
 /**
  * Data do calendário.
- *   day: dia; month: mês (1 a 12); year: ano (a partir de 1).
+ *  day: dia; month: mês (1 a 12); year: ano (a partir de 1).
  */
 struct Date
 {
